@@ -80,7 +80,7 @@ async function boot() {
   setStatus('Loading flood data…');
 
   try {
-    await flood.load('./data/upd_flood_header.json');
+    await flood.load('./upd_flood_header.json');
   } catch (e) {
     setStatus('Could not load flood data. Check console.', 'err');
     console.error(e);
