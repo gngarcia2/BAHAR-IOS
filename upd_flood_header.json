@@ -1,0 +1,15 @@
+{
+  "bounds": {
+    "west": 121.02,
+    "south": 14.61,
+    "east": 121.11,
+    "north": 14.7
+  },
+  "cols": 1800,
+  "rows": 1800,
+  "cellDeg": 5e-05,
+  "step": 0.01,
+  "dtype": "uint16-le",
+  "dataFile": "upd_flood.bin",
+  "encoding": "uint16 LE - value x 0.01 = depth_metres; 0 = no flood"
+}
